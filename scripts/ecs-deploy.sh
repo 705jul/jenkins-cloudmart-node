@@ -2,7 +2,7 @@
 set -euo pipefail
 export AWS_PAGER=""
 REGION=ap-northeast-2
-CLUSTER=cloudmart-cluster
+CLUSTER=smart-koala-k7jxtxcloudmart-cluster
 SERVICE=cloudmart-service
 IMAGE="$(cat ecr-digest-ref.txt)"
 ACCOUNT="$(aws sts get-caller-identity --query Account --output text --region "$REGION")"
